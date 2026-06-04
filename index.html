@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Jogo da memória com HTML, CSS e JavaScript." />
+    <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="./logo192.png" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="stylesheet" href="./assets/style.css" />
+    <title>Jogo da Memória</title>
+</head>
+<body>
+<div id="menu">
+    <h1>Jogo da Memória</h1>
+    <div class="difficulties">
+        <button onclick="startGame('easy')">Fácil (6 pares)</button>
+        <button onclick="startGame('medium')">Normal (10 pares)</button>
+        <button onclick="startGame('hard')">Difícil (15 pares)</button>
+    </div>
+</div>
+<div id="game" style="display: none;">
+    <div id="hud">
+        <span>Tempo: <span id="time">0</span>s</span>
+        <span>Erros: <span id="mistakes">0</span></span>
+    </div>
+    <div id="cardboard"></div>
+    <button onclick="giveup()">Desistir</button>
+</div>
+<div id="scoreboard" style="display: none;">
+    <h2>Classificação</h2>
+    <table id="ranking">
+        <thead>
+            <tr>
+                <th>Posição</th>
+                <th>Pontos</th>
+                <th>Tempo</th>
+                <th>Erros</th>
+            </tr>
+        </thead>
+    </table>
+    <button onclick="restart()">Tentar Novamente</button>
+</div>
+<script src="./assets/app.js"></script>
+</body>
+</html>
